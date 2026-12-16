@@ -29,6 +29,36 @@ footer{padding:30px 0 45px}.footer-top{display:flex;align-items:center;justify-c
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding:75px 0 100px;gap:25px}.hero-art{grid-row:1;height:420px}.hero-copy{grid-row:2}.art-frame{width:min(78%,390px)}.big-p{font-size:280px}.sticker{right:7%;top:40px}.side-note{left:2%}.tiles{grid-template-columns:1fr 1fr}.tile:first-child{grid-column:span 2}.section-head{display:block}.section-intro{margin-top:22px}.scroll-cue{display:none}}
 @media(max-width:560px){.wrap{width:calc(100% - 34px)}.nav{height:72px}.nav-right{gap:16px}.nav-right a{font-size:11px}.nav-right a:nth-child(2){display:none}.nav-pill{padding:9px 12px}.hero{padding:50px 0 75px;min-height:auto}.hero-art{height:340px}.art-frame{width:78%;border-radius:180px 180px 12px 12px}.big-p{font-size:230px}.sticker{width:86px;height:86px;font-size:8px;right:0;top:26px}.sticker span{font-size:20px}h1{font-size:clamp(69px,19vw,100px)}.lead{font-size:14px}.hero-actions{margin-top:24px}.button{padding:14px 15px}.hero{gap:10px}section{padding:75px 0}.section-title{font-size:48px}.tiles{grid-template-columns:1fr}.tile:first-child{grid-column:auto}.tile{min-height:210px}.tile h3{margin-top:48px}.statement{padding:30px 24px}.contact-panel{padding:30px 24px;display:block}.contact-link{margin-top:20px}.footer-top{align-items:flex-start;flex-direction:column;gap:13px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* PAUL AI */
+.ai-launch{position:fixed;right:26px;bottom:25px;z-index:30;width:62px;height:62px;border:1px solid rgba(213,255,84,.55);border-radius:50%;background:var(--lime);color:#10110a;display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 45px #0009;transition:transform .2s,box-shadow .2s}
+.ai-launch:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 16px 55px #000b}
+.ai-launch svg{width:26px;height:26px}
+.ai-launch .ai-launch-label{position:absolute;right:72px;white-space:nowrap;background:#171720;border:1px solid var(--line);border-radius:6px;padding:9px 12px;color:var(--ink);font:10px var(--mono);letter-spacing:.7px}
+.ai-panel{position:fixed;right:26px;bottom:100px;z-index:31;width:min(390px,calc(100vw - 32px));height:min(570px,calc(100dvh - 130px));display:none;flex-direction:column;border:1px solid rgba(213,255,84,.25);border-radius:15px;background:#101016;box-shadow:0 24px 90px #000b;overflow:hidden}
+.ai-panel.open{display:flex;animation:aiIn .22s ease-out}
+@keyframes aiIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.ai-head{padding:18px 18px 15px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:linear-gradient(110deg,#1d1b27,#111118)}
+.ai-head-main{display:flex;align-items:center;gap:12px}
+.ai-avatar{width:37px;height:37px;border-radius:12px;background:var(--lime);color:#11130a;display:grid;place-items:center;font:700 17px 'Space Grotesk'}
+.ai-head strong{display:block;font:700 14px 'Space Grotesk';letter-spacing:-.3px}
+.ai-status{display:flex;align-items:center;gap:6px;color:#96939f;font:9px var(--mono);margin-top:4px}
+.ai-status:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+.ai-close{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;background:transparent;color:#aaa7b2;font-size:19px;cursor:pointer}
+.ai-messages{flex:1;overflow:auto;padding:17px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+.ai-msg{max-width:88%;padding:11px 13px;border-radius:12px;font-size:12px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.ai-msg.bot{align-self:flex-start;background:#1b1a23;border:1px solid var(--line);color:#e9e6ed;border-top-left-radius:4px}
+.ai-msg.user{align-self:flex-end;background:var(--lime);color:#15170d;border-top-right-radius:4px}
+.ai-typing{color:#9995a2;font:10px var(--mono);padding:3px 4px}
+.ai-compose{padding:13px;border-top:1px solid var(--line);background:#14131a}
+.ai-form{display:flex;align-items:end;gap:8px}
+.ai-input{flex:1;min-width:0;max-height:100px;resize:none;border:1px solid var(--line);border-radius:9px;background:#0b0b10;color:var(--ink);padding:12px;font:12px Manrope;outline:none}
+.ai-input:focus{border-color:rgba(213,255,84,.55)}
+.ai-send{width:42px;height:42px;flex-shrink:0;border:0;border-radius:9px;background:var(--lime);color:#11130a;font-size:19px;font-weight:800;cursor:pointer}
+.ai-send:disabled{opacity:.45;cursor:wait}
+.ai-disclaimer{margin:8px 2px 0;color:#706d79;font:9px/1.5 var(--mono)}
+@media(max-width:560px){.ai-launch{right:16px;bottom:16px;width:57px;height:57px}.ai-launch .ai-launch-label{display:none}.ai-panel{right:8px;bottom:82px;width:calc(100vw - 16px);height:min(600px,calc(100dvh - 100px))}}
+
 </style>
 </head>
 <body>
@@ -58,8 +88,47 @@ footer{padding:30px 0 45px}.footer-top{display:flex;align-items:center;justify-c
 <div class="devunion-footer-attribution" role="contentinfo">Diese Website wurde entwickelt von <a href="https://github.com/DEVUnion-by-Adam" target="_blank" rel="noopener noreferrer">DEVUnion</a>.</div>
 <!-- DEVUNION-FOOTER-END -->
 </footer>
+
+<button class="ai-launch" id="aiLaunch" type="button" aria-label="Paul KI öffnen" aria-expanded="false">
+  <span class="ai-launch-label">PAUL'S KI-ASSISTENT</span>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.64 5.64l2.12 2.12m8.48 8.48 2.12 2.12m0-12.72-2.12 2.12m-8.48 8.48-2.12 2.12"/><circle cx="12" cy="12" r="5"/></svg>
+</button>
+<aside class="ai-panel" id="aiPanel" aria-label="Paul KI-Assistent" aria-hidden="true">
+  <div class="ai-head"><div class="ai-head-main"><div class="ai-avatar">P.</div><div><strong>Paul's KI-Assistent</strong><div class="ai-status">ONLINE · BETA</div></div></div><button class="ai-close" id="aiClose" type="button" aria-label="Chat schließen">×</button></div>
+  <div class="ai-messages" id="aiMessages" aria-live="polite"><div class="ai-msg bot">Hey! 👋 Ich bin Pauls KI-Assistent. Frag mich etwas oder quatsch einfach los.</div></div>
+  <div class="ai-compose"><form class="ai-form" id="aiForm"><textarea class="ai-input" id="aiInput" rows="1" maxlength="2000" placeholder="Schreib eine Nachricht …" aria-label="Nachricht"></textarea><button class="ai-send" id="aiSend" type="submit" aria-label="Senden">↑</button></form><div class="ai-disclaimer">KI-generierte Antworten können Fehler enthalten.</div></div>
+</aside>
+
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
+const aiLaunch=document.getElementById('aiLaunch');
+const aiPanel=document.getElementById('aiPanel');
+const aiClose=document.getElementById('aiClose');
+const aiForm=document.getElementById('aiForm');
+const aiInput=document.getElementById('aiInput');
+const aiMessages=document.getElementById('aiMessages');
+const aiSend=document.getElementById('aiSend');
+const aiHistory=[];
+const aiEndpoint='https://eopvkwhcgznvubesaszv.supabase.co/functions/v1/paul-ai';
+function aiToggle(open){aiPanel.classList.toggle('open',open);aiPanel.setAttribute('aria-hidden',String(!open));aiLaunch.setAttribute('aria-expanded',String(open));if(open)aiInput.focus()}
+aiLaunch.addEventListener('click',()=>aiToggle(!aiPanel.classList.contains('open')));
+aiClose.addEventListener('click',()=>aiToggle(false));
+function aiBubble(text,role){const el=document.createElement('div');el.className='ai-msg '+role;el.textContent=text;aiMessages.appendChild(el);aiMessages.scrollTop=aiMessages.scrollHeight;return el}
+aiInput.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();aiForm.requestSubmit()}});
+aiForm.addEventListener('submit',async e=>{
+ e.preventDefault();const message=aiInput.value.trim();if(!message||aiSend.disabled)return;
+ aiBubble(message,'user');aiInput.value='';aiSend.disabled=true;
+ const typing=document.createElement('div');typing.className='ai-typing';typing.textContent='Paul’s KI denkt nach …';aiMessages.appendChild(typing);aiMessages.scrollTop=aiMessages.scrollHeight;
+ try{
+  const response=await fetch(aiEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,history:aiHistory.slice(-8)})});
+  const data=await response.json();typing.remove();
+  if(!response.ok)throw new Error(data.error||'Die Anfrage ist fehlgeschlagen.');
+  aiBubble(data.reply,'bot');aiHistory.push({role:'user',content:message},{role:'assistant',content:data.reply});
+ }catch(err){typing.remove();aiBubble(err.message||'Die KI ist gerade nicht erreichbar.','bot')}
+ finally{aiSend.disabled=false;aiInput.focus()}
+});
+
 const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
