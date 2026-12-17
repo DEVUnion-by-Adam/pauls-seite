@@ -68,7 +68,22 @@ footer{padding:30px 0 45px}.footer-top{display:flex;align-items:center;justify-c
 @media(max-width:560px){.ai-launch{right:16px;bottom:16px;width:57px;height:57px}.ai-launch .ai-launch-label{display:none}.ai-panel{right:8px;bottom:82px;width:calc(100vw - 16px);height:min(600px,calc(100dvh - 100px))}}
 
 </style>
-</head>
+<style id="paul-premium-upgrade">
+:root{--electric:#b6a0ff}::selection{background:var(--lime);color:#09090d}:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+header{position:sticky;top:0;background:rgba(9,9,13,.82);backdrop-filter:blur(18px);z-index:10}
+.hero{min-height:min(790px,calc(100svh - 86px))}.hero-art:after{content:"";position:absolute;inset:7% 3%;border:1px solid rgba(213,255,84,.14);border-radius:50%;transform:rotate(-23deg) scaleX(.72);pointer-events:none;animation:orbit 22s linear infinite}
+.art-frame{transition:transform .7s,border-color .4s}.hero-art:hover .art-frame{transform:translateY(-8px) rotate(1deg);border-color:rgba(213,255,84,.42)}
+.big-p{animation:pulseP 7s ease-in-out infinite}.sticker{animation:floatSticker 6s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(337deg) scaleX(.72)}}@keyframes pulseP{50%{text-shadow:0 0 90px rgba(213,255,84,.3)}}@keyframes floatSticker{50%{translate:0 -12px;rotate:4deg}}
+.tiles .tile{transition:transform .35s,border-color .35s}.tiles .tile:hover{transform:translateY(-7px);border-color:rgba(213,255,84,.38)}
+#paul-signal{border-block:1px solid var(--line);overflow:hidden;background:linear-gradient(90deg,rgba(213,255,84,.045),rgba(168,139,255,.06),rgba(213,255,84,.045))}
+.signal-track{display:flex;width:max-content;gap:32px;padding:17px 0;animation:signal 32s linear infinite;font:10px var(--mono);letter-spacing:2px;color:#aaa6b4}.signal-track span{white-space:nowrap}.signal-track b{color:var(--lime);font-weight:500}@keyframes signal{to{transform:translateX(-50%)}}
+#paul-note{padding:78px 0}.note-card{display:grid;grid-template-columns:1fr .65fr;gap:35px;align-items:center;padding:clamp(28px,5vw,58px);border:1px solid rgba(255,255,255,.12);border-radius:14px;background:radial-gradient(ellipse at 90% 15%,rgba(168,139,255,.15),transparent 40%),linear-gradient(130deg,#171720,#101016)}
+.note-label{font:10px var(--mono);letter-spacing:1.8px;color:var(--lime)}.note-card h2{font-size:clamp(32px,4.4vw,54px);line-height:1;letter-spacing:-.07em;margin:15px 0}.note-card p{color:#aaa7b2;line-height:1.85;font-size:14px;max-width:560px;margin:0}.note-mark{font:700 clamp(80px,13vw,150px)/.8 'Space Grotesk';letter-spacing:-.12em;color:transparent;-webkit-text-stroke:1px rgba(213,255,84,.55);text-align:center}
+.devunion-footer-attribution{padding:18px 0 26px;color:#777380;font-size:11px}.devunion-footer-attribution a{color:var(--lime);text-underline-offset:3px}
+@media(max-width:760px){.hero{min-height:unset;padding:75px 0 95px;grid-template-columns:1fr;gap:18px}.hero-art{height:390px}.art-frame{width:min(78%,360px)}.side-note{display:none}.note-card{grid-template-columns:1fr}.note-mark{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style></head>
 <body>
 <header class="wrap"><nav class="nav"><a class="brand" href="#">PAUL<span>.</span></a><div class="nav-right"><a href="#about">ÜBER MICH</a><a href="#vibes">MEIN VIBE</a><a class="nav-pill" href="#kontakt">SAG HALLO</a></div></nav></header>
 <main>
@@ -87,7 +102,8 @@ footer{padding:30px 0 45px}.footer-top{display:flex;align-items:center;justify-c
 <div class="scroll-cue">SCROLL TO EXPLORE</div>
 </div>
 <section id="about"><div class="wrap"><div class="section-head reveal"><div><div class="overline">01 / THE INTRO</div><h2 class="section-title">Einfach ich.<br><em>Ohne Filter.</em></h2></div><p class="section-intro">Keine Standard-Bio und kein austauschbares Profil. Einfach eine Seite, die Platz für Persönlichkeit lässt und sich mit der Zeit weiterentwickeln kann.</p></div><div class="tiles"><article class="tile reveal"><div class="tile-number">01 — PERSONAL</div><h3>Mein Platz.</h3><p>Eine digitale Bühne, die nicht versucht, jemand anderes zu sein. Direkt, eigen und ziemlich persönlich.</p></article><article class="tile reveal"><div class="tile-number">02 — CURIOSITY</div><h3>Neue Ideen.</h3><p>Raum für Interessen, Gedanken und Dinge, die mich neugierig machen.</p></article><article class="tile reveal"><div class="tile-number">03 — IN PROGRESS</div><h3>Next chapter.</h3><p>Das hier ist kein fertiges Kapitel. Die Seite darf wachsen und sich verändern.</p></article></div></div></section>
-<section id="vibes"><div class="wrap"><div class="statement reveal"><p>„Mach dein Ding. Nicht, weil es alle machen – sondern weil es <span>deins</span> ist.“</p><small>Eine Erinnerung an mich selbst.</small></div></div></section>
+<div id="paul-signal" aria-label="Paul — personal space"><div class="signal-track" aria-hidden="true"><span>PAUL <b>✳</b> PERSONAL SPACE <b>✳</b> IDEAS IN MOTION <b>✳</b> KEEP IT REAL <b>✳</b> BUILT WITH CURIOSITY <b>✳</b></span><span>PAUL <b>✳</b> PERSONAL SPACE <b>✳</b> IDEAS IN MOTION <b>✳</b> KEEP IT REAL <b>✳</b> BUILT WITH CURIOSITY <b>✳</b></span></div></div>
+<section id="paul-note"><div class="wrap"><div class="note-card reveal"><div><div class="note-label">A LITTLE REMINDER / 001</div><h2>Dein Weg.<br><em>Dein Tempo.</em></h2><p>Du musst nicht alles schon wissen. Es reicht, neugierig zu bleiben, Dinge auszuprobieren und deinen eigenen Stil zu finden. Dieser Platz im Internet ist dafür da, genau das festzuhalten.</p></div><div class="note-mark" aria-hidden="true">P.</div></div></div></section><section id="vibes"><div class="wrap"><div class="statement reveal"><p>„Mach dein Ding. Nicht, weil es alle machen – sondern weil es <span>deins</span> ist.“</p><small>Eine Erinnerung an mich selbst.</small></div></div></section>
 <section id="kontakt"><div class="wrap"><div class="contact-panel reveal"><div><h2>Let's talk.</h2><p>Eine Frage, eine Idee oder einfach nur kurz Hallo sagen? Ich freue mich, von dir zu hören.</p></div><form class="contact-form" action="https://formsubmit.co/adam_kraus@icloud.com" method="POST">
           <input type="hidden" name="_subject" value="Neue Nachricht über Pauls Website">
           <input type="hidden" name="_template" value="table">
